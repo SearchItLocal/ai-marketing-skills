@@ -1,0 +1,43 @@
+{
+  "slug": "acme-plumbing",
+  "business_name": "Acme Plumbing Co",
+  "primary_category": "Plumber",
+  "website": "https://www.example.com",
+  "phone": "02 5550 1234",
+  "email": "hello@example.com",
+  "address": {
+    "street": "1 Example Street",
+    "suburb": "Sampleville",
+    "state": "NSW",
+    "postcode": "2000",
+    "country": "AU"
+  },
+  "geo": {"lat": -33.8700, "lng": 151.2100},
+  "opening_hours": ["Mo-Fr 07:00-17:00", "Sa 08:00-12:00"],
+  "emergency_24_7": true,
+  "services": [
+    {"name": "Blocked Drains", "slug": "blocked-drains"},
+    {"name": "Hot Water Systems", "slug": "hot-water-systems"},
+    {"name": "Leak Detection", "slug": "leak-detection"}
+  ],
+  "service_areas": [
+    {"suburb": "Sampleville", "postcode": "2000", "notes": "Head office. Mostly 1920s semis with clay sewer pipes."},
+    {"suburb": "Example Heights", "postcode": "2001", "notes": "Hilly, large gum trees, tree-root drain blockages common."},
+    {"suburb": "Testford", "postcode": "2002", "notes": "New estates built after 2015, PVC pipes, mostly hot water installs."}
+  ],
+  "usps": ["Upfront fixed-price quotes", "Same-day service before 2pm"],
+  "trust": {
+    "licence": "[CONFIRM: licence number]",
+    "insured": true,
+    "years_in_business": null,
+    "google_rating": null,
+    "review_count": null,
+    "guarantees": []
+  },
+  "case_studies": [
+    {"suburb": "Example Heights", "summary": "Cleared tree-root blockage in clay sewer line with jetter and relined 6m of pipe."}
+  ],
+  "tone": "Friendly, plain-spoken, practical",
+  "brand_rules": ["Never say 'cheap'", "Always mention upfront pricing"],
+  "competitors": ["https://competitor-one.example.com", "https://competitor-two.example.com"]
+}

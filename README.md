@@ -25,6 +25,7 @@ These aren't prompts. They're complete workflows — scripts, scoring algorithms
 | [**Deck Generator**](./deck-generator/) | AI-generated slide decks with consistent visual styles in minutes | Image Generator, Google Slides Builder, Style Presets |
 | [**YT Competitive Analysis**](./yt-competitive-analysis/) | Find outlier videos and packaging patterns across any YouTube channels | Outlier Detector, Title Pattern Extractor, Channel Benchmarker |
 | [**X Long-Form + Humanizer**](./x-longform-post/) | Write X articles that sound human — with a 24-pattern AI slop detector | Post Writer, Humanizer Checklist, ASCII Diagram Builder |
+| [**SIL Local Content**](./sil-local-content/) | Local SEO content for service businesses — service, suburb, GBP, blog — without doorway pages | Brief Builder, Schema Generator, Duplicate Checker, Local Expert Panel |
 
 ---
 
